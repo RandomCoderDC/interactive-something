@@ -15,7 +15,7 @@ function ApologyCard({ yesButtonRef, message }) {
     <>
       <div className="card">
         <div className="apology-emoji">🥲</div>
-        <h1>I'm Really Sorry V Saini</h1>
+        <h1>I'm Really Sorry Vanshika</h1>
 
         <p className="subtitle">{message}</p>
 
